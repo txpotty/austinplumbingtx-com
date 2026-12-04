@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://austinplumbingtx.com/sitemap.xml
